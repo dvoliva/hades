@@ -12,7 +12,6 @@ https://docs.djangoproject.com/en/4.2/ref/settings/
 
 import sys #averiguar como funciona esto, es para que pueda encontrar el modulo core, ya que esta fuera del directorio app
 from pathlib import Path
-
 from app import db
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
@@ -63,7 +62,7 @@ ROOT_URLCONF = 'app.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
+        'DIRS': [BASE_DIR / 'templates'],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
